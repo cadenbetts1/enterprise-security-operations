@@ -107,8 +107,7 @@ Planned for January 1-5, 2027.
 ## Lab Disclaimer
 All testing was conducted in an authorized, isolated personal
 home lab using controlled test accounts and simulated events.
-No production or military systems were targeted or accessed
-as part of this project.
+
 
 ## Author
 Caden M. Betts
